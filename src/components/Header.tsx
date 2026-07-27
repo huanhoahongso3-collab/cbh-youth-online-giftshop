@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { Search, ChevronDown, ShoppingCart, User } from "lucide-react";
 
 const navLinks = [
@@ -16,9 +17,14 @@ export default function Header() {
       <div className="mx-auto flex h-[70px] max-w-[1280px] items-center justify-between gap-6 px-6">
         {/* Logo */}
         <a href="#" className="flex shrink-0 items-center gap-2">
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-green-600 text-lg font-bold text-white">
-            🐸
-          </span>
+          <Image
+            src="/assets/logo.png"
+            alt="Giftshop Chuyên Biên Hòa"
+            width={36}
+            height={36}
+            className="h-9 w-9"
+            priority
+          />
           <span className="leading-tight">
             <span className="block text-base font-bold text-slate-800">Giftshop</span>
             <span className="block text-xs text-slate-500">Chuyên Biên Hòa</span>
